@@ -1,2 +1,5 @@
 Welcome to the evoting-system wiki!
-ijunuyjhy
+---Week 02---
+So as mentioned in week 1 our idea was about creating an Electronic Voting System. This week we had to think of what type of technology we were going to use to implement the idea. Me and Patrik assigned tasks to the other members. Paolo and Arbi were assigned to implement the front end using JavaFX, while Jusild and Rei will implement the website front end using Bootstrap. Me and Patrik will take care of the back end using java.
+---Week 01---
+In the first week we discussed with each other about different project ideas. Paolo brought up the idea of creating a mobile app to list offers from different shops so that the user can check the best price for a product. Rei gave another idea to implement a mobile app to compare prices between electronic devices in different stores in Albania. Jusild wanted to create a mobile app to implement the school system (LMS + EIS) but it was a very common idea and we wanted something more special. Arbi wanted to implement a parking management system software for Tirana. Me and Patrik wanted to do something that concerns the current situation in Albania and we gave the idea of improving the current voting system and to create an Electronic Voting System. The idea was liked by the other members of the group and we decided the EVS to be our project.

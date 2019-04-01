@@ -1,6 +1,7 @@
 Week 3
 During the third week i have built up one of the two application's front-ends using FXML which is an XML-based user interface that we agreed on utilizing.I have created appropriate labels and their respective textfields.
 I have also created buttons that will be handled in the future with Java.
+
 Week 2
 The leader of my group, Regan Kaçi and Patrik Simixhu assigned respective tasks for each team member. I am going to work with Paolo Zenalak, and our task is making our projects front end using JavaFx. I have started working using JavaFx and i am trying to make the first page that will be displayed on our E-Voting project.
 

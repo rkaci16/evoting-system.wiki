@@ -1,4 +1,8 @@
 Welcome to the evoting-system wiki!
+* ---Week 04---
+In week 4 we continued are work mentioned in week 3 by adding more to our work. Paolo and Arbi continued implementing the applications front end adding more event handlers and improving the visual side of the applications. Rei and Jusild have also added to the web page new features and a new style. Me and Patrik wrote the Requirements Specifications. I was assigned Executive Summary and Non-Functional Requirements while Patrik was assigned to do the Project Overview and Description and Functional Requirements. 
+* ---Week 03---
+In the third week Arbi and Paolo have made the sketches of the two applications (Voter and Supervisor) and started implementing the sketch in JavaFX while Rei and Jusild made the sketches for the web and started with the HTML and CSS. Patrik started working with the DataBase by creating appropriate relations between tables of the database, classes that execute and run queries etc. I implemented using Java the TCP connection that will serve for the connection between the two apps (Supervisor-Voter).
 * ---Week 02---
 So as mentioned in week 1 our idea was about creating an Electronic Voting System. This week we had to think of what type of technology we were going to use to implement the idea. Me and Patrik assigned tasks to the other members. Paolo and Arbi were assigned to implement the front end using JavaFX, while Jusild and Rei will implement the website front end using Bootstrap. Me and Patrik will take care of the back end using java.
 * ---Week 01---

@@ -1,3 +1,12 @@
+Week3
+After we decided how the final structure of the project was going to be, the tasks that I made for this week were:
+
+1) Setting up the database
+2) Creating appropriate relations between tables of the database
+3) Creating classes that will make connection using JDBC
+4) Creating classes that execute and run queries
+
+
 Week2
 Me and Regan together decided to assign respective tasks on each participant of the group based on their capabilities.We are using Java and JavaFx, and I was assigned to work on backend of the application.  
 

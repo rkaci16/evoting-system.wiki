@@ -1,3 +1,7 @@
+---Week 04--- In the fourth week we continued improving the front-end by evaluating the visual side and working more on buttons needed.Also worked on some non functional requirements with Regan. 
+
+---Week 03--- The third week started by sketching the supervisor app, and giving the first idea of app design. Also started to create buttons needed for the required functions. 
+
 ---Week 02--- After the first week and the chosen idea, Regan as a team leader, was talking with me about tasks that we have to do.
 So we agreed that me and Arbi will take care of front end , and we will use JavaFx.
 

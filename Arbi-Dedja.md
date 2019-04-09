@@ -1,3 +1,5 @@
+Week 4.
+In the third week i have been using FMXL
 Week 3.
 During the third week i have built up one of the two application's front-ends using FXML which is an XML-based user interface that we agreed on utilizing.I have created appropriate labels and their respective textfields.
 I have also created buttons that will be handled in the future with Java.

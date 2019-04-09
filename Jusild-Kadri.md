@@ -4,7 +4,7 @@ In this week, collaborating with Rei, we implemented more html and css code into
 Week 3:
 In this week we were assigned to do the sketches for the website. We created an idea about the design of the Web and then we did sketch the three main pages of the website in A4 paper. We also started implementing some of the code into the main page.
 ......
-**Week 2**:
+Week 2
 We chose the EVO(Electronic Voting System) as our project. Our team leader decided to give us tasks. Me and Rei Packolli were tasked to implement the front end of the website needed for this project using Bootstrap as suggested by the team leader.
 ........
 Week 1:

@@ -1,6 +1,6 @@
 Welcome to the evoting-system wiki!
 * ---Week 10 ---
-
+This week the work on the second draft continued and the diagrams were discussed with the other members of the group to check if they were made correctly and improvements were made on some of the diagrams. Also work on the second draft was concluded
 * ---Week 09 ---
 This week the team started working on the diagrams and the second draft. Every member was assigned a specific diagram.
 I worked with several diagrams as required which are useful for the development of our software.

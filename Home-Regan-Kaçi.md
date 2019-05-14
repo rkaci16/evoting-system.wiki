@@ -1,4 +1,15 @@
 Welcome to the evoting-system wiki!
+* ---Week 10 ---
+
+* ---Week 09 ---
+This week the team started working on the diagrams and the second draft. Every member was assigned a specific diagram.
+I worked with several diagrams as required which are useful for the development of our software.
+* ---Week 08---
+This week I worked with the Database and continued the implementation. Patrik created UserController class that will handle the User Voting GUI and also interact with the other classes. Jusild and Rei continued their work with the web development and gave new ideas on how to implement the web page. Paolo and Arbi started implementing the new ideas they proposed in the previous week
+* ---Week 06---
+Me and Patrik implemented the necessary classes in java with their respective methods that will be used for sending and receiving messages through TCP protocol. Rei and Jusild started working exit poll that will be used on the web development. Arbi and Paolo gave new ideas on the GUI implementation and continued their work with JavaFX. Also DB implementation was started.
+* ---Week 05---
+ This week discussions were made with Patrik on the computers will interact with each other and we decided to use TCP connection for a more reliable and secure connection also further practical and theoretical works were done. Rei and Jusild continued their work with the web development and started learning javascript. Paolo and Arbi continued their work on learning javafx and continuing implementing the code. 
 * ---Week 04---
 In week 4 we continued are work mentioned in week 3 by adding more to our work. Paolo and Arbi continued implementing the applications front end adding more event handlers and improving the visual side of the applications. Rei and Jusild have also added to the web page new features and a new style. Patrik continued implementing the database while I continued with the implementation of the TCP connection of the apps. This week we also completed the Requirements Specifications. I and Paolo were assigned Non-Functional Requirements, Patrik and Arbi were assigned to do the Functional Requirements while Rei and Jusild were assigned to do the Executive Summary and Product Description
 * ---Week 03---

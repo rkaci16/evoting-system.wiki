@@ -1,3 +1,16 @@
+**Week 10**: 
+In the last week implemented the php code in html file by using htccasses file.
+
+**Week 9**: I worked on developing diagrams. 
+
+**Week 8**: Me and Jusild started created the tables on database and we fixed some errors with MySQL code.
+
+**Week 7**: 
+Nothing
+**Week 6**: Me and Jusild started creating the exit poll. Php language and mySQL were used to program this part
+
+**Week 5**: We continued improving our website interface. No problems or errors were shown.
+
 **Week 4**: In this week, collaborating with Jusild, we implemented more html and css code into the front page. We also continued designing the other tabs of the website. Internally linking with the front page was took in consideration.
 
 **Week 3**: In this week we were assigned to do the sketches for the website. We created an idea about the design of the Web and then we did sketch the three main pages of the website in A4 paper. We also started implementing some of the html and css code into the main page.

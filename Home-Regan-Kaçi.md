@@ -1,4 +1,10 @@
 Welcome to the evoting-system wiki!
+* ---Week 13 ---
+During this week we ended all what was required from the project. Also we reviewed  the code and adjusted some functionalites. Supervisor App was finished we started with Voter App. Jusild and Rei continued their work on the web. Arbi and Paolo started working on the GUI of the Voter App with JavaFX. While me and Patrik continued working with the back end of the Voter App with java.
+* ---Week 12 ---
+During this week we discussed about coding progress. Also we reviewed  the code and adjusted some functionalites. As Admin App was finished we started with Supervisor App. Jusild and Rei continued their work on the web. Arbi and Paolo started working on the GUI of the Supervisor App with JavaFX. While me and Patrik continued working with the back end of the Supervisor App with java.
+* ---Week 11 ---
+During this week we discussed about coding. Also working with BitBucket and every one was assigned a part of the project's code. Jusild and Rei continued their work on the web. Arbi and Paolo started working on the GUI of the Admin App with JavaFX. While me and Patrik continued working with the back end of the Admin App with java.
 * ---Week 10 ---
 This week the work on the second draft continued and the diagrams were discussed with the other members of the group to check if they were made correctly and improvements were made on some of the diagrams. Also work on the second draft was concluded
 * ---Week 09 ---
